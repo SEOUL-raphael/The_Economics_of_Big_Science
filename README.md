@@ -40,34 +40,60 @@
 |-- LICENSE_NOTICE.md
 |-- PROMPT.md
 |-- .gitignore
-`-- translated-docx/
-    |-- The_Economics_of_Big_Science_KO_translation_FULL.docx
+|-- translated-docx/
+|   |-- The_Economics_of_Big_Science_KO_translation_FULL.docx
+|   `-- parts/
+|       |-- The_Economics_of_Big_Science_KO_translation_part1.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part2.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part3.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part4.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part5.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part6.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part7.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part8.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part9.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part10.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part11.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part12.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part13.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part14.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part15.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part16.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part17.docx
+|       |-- The_Economics_of_Big_Science_KO_translation_part18.docx
+|       `-- The_Economics_of_Big_Science_KO_translation_part19.docx
+`-- translated-md/
+    |-- The_Economics_of_Big_Science_KO_translation_FULL.md
     `-- parts/
-        |-- The_Economics_of_Big_Science_KO_translation_part1.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part2.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part3.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part4.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part5.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part6.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part7.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part8.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part9.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part10.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part11.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part12.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part13.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part14.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part15.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part16.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part17.docx
-        |-- The_Economics_of_Big_Science_KO_translation_part18.docx
-        `-- The_Economics_of_Big_Science_KO_translation_part19.docx
+        |-- The_Economics_of_Big_Science_KO_translation_part1.md
+        |-- The_Economics_of_Big_Science_KO_translation_part2.md
+        |-- The_Economics_of_Big_Science_KO_translation_part3.md
+        |-- The_Economics_of_Big_Science_KO_translation_part4.md
+        |-- The_Economics_of_Big_Science_KO_translation_part5.md
+        |-- The_Economics_of_Big_Science_KO_translation_part6.md
+        |-- The_Economics_of_Big_Science_KO_translation_part7.md
+        |-- The_Economics_of_Big_Science_KO_translation_part8.md
+        |-- The_Economics_of_Big_Science_KO_translation_part9.md
+        |-- The_Economics_of_Big_Science_KO_translation_part10.md
+        |-- The_Economics_of_Big_Science_KO_translation_part11.md
+        |-- The_Economics_of_Big_Science_KO_translation_part12.md
+        |-- The_Economics_of_Big_Science_KO_translation_part13.md
+        |-- The_Economics_of_Big_Science_KO_translation_part14.md
+        |-- The_Economics_of_Big_Science_KO_translation_part15.md
+        |-- The_Economics_of_Big_Science_KO_translation_part16.md
+        |-- The_Economics_of_Big_Science_KO_translation_part17.md
+        |-- The_Economics_of_Big_Science_KO_translation_part18.md
+        `-- The_Economics_of_Big_Science_KO_translation_part19.md
 ```
 
 ## 번역 파일
 
 - 통합본: `translated-docx/The_Economics_of_Big_Science_KO_translation_FULL.docx`
 - 분할본: `translated-docx/parts/The_Economics_of_Big_Science_KO_translation_part1.docx`부터 `translated-docx/parts/The_Economics_of_Big_Science_KO_translation_part19.docx`까지 총 19개 파일
+- GitHub 열람용 Markdown 통합본: `translated-md/The_Economics_of_Big_Science_KO_translation_FULL.md`
+- GitHub 열람용 Markdown 분할본: `translated-md/parts/The_Economics_of_Big_Science_KO_translation_part1.md`부터 `translated-md/parts/The_Economics_of_Big_Science_KO_translation_part19.md`까지 총 19개 파일
+
+Markdown 파일은 GitHub에서 바로 내용을 확인할 수 있도록 DOCX 번역본에서 텍스트를 추출해 만든 열람용 파일입니다. 표, 줄바꿈, 제목 등 일부 서식은 Markdown 환경에 맞게 단순화될 수 있으므로, 최종 서식 확인이 필요한 경우 DOCX 파일을 기준으로 확인해 주십시오.
 
 ## 인용 안내
 

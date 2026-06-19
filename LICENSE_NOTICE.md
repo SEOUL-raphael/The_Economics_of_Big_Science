@@ -34,6 +34,7 @@ The original Springer Open Access work is made available under the Creative Comm
 - formatting adjusted for Korean readers
 - chapter-based file separation
 - integrated DOCX file created
+- Markdown viewing files generated from the Korean DOCX files for GitHub readability
 
 ## Disclaimer
 
