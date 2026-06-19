@@ -1,0 +1,38 @@
+﻿# Operating system temporary files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.Trashes/
+
+# Office temporary and lock files
+~$*.docx
+~$*.doc
+~$*.xlsx
+~$*.pptx
+*.tmp
+*.temp
+*.bak
+*.wbk
+
+# Archive and extraction byproducts
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+__MACOSX/
+*.part
+*.crdownload
+*.download
+
+# Editor and tooling noise
+.vscode/
+.idea/
+*.swp
+*.swo
